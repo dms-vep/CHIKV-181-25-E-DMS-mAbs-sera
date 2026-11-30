@@ -1,0 +1,88 @@
+# Configuration for logo plots showing effects of mutations on antibody neutralization
+
+# list logo plots to make
+logoplots:
+  CHK265:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: CHK-265
+  CHK166:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: CHK-166
+  CHK102:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: CHK-102
+  CHK152:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: CHK-152
+  4J21:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: 4J21
+  4N12:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: 4N12
+  RRV12:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: RRV12
+  DC2M108:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: DC2M108
+  DC2M357:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: DC2M357
+  ARBSURV944:  # name of serum as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: ARBSURV944
+  ARBSURV1075:  # name of serum as in results/summaries/all_antibodies_and_sera.csv
+    top_n: 15  # show this many of the top sites in terms of total escape
+    add_sites: []  # add these sites
+    dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
+      widthscale: 1
+      heightscale: 1
+      title: ARBSURV1075
+
+# minimum of cell entry scale at this value
+min_entry: -4
+
+# start the Blues color scale for cell entry at this fraction (0 = white) so that
+# letters at min_entry are a light but visible blue rather than white
+entry_cmap_start: 0.3

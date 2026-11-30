@@ -1,0 +1,988 @@
+﻿site,sequential_site,protein_site,region,domain,6nk6_chain,6nk7_chain,contacts
+1(E3),2,1,E3,E3,,"U,V,W,X",no
+2(E3),3,2,E3,E3,,"U,V,W,X",no
+3(E3),4,3,E3,E3,,"U,V,W,X",no
+4(E3),5,4,E3,E3,,"U,V,W,X",no
+5(E3),6,5,E3,E3,,"U,V,W,X",no
+6(E3),7,6,E3,E3,,"U,V,W,X",no
+7(E3),8,7,E3,E3,,"U,V,W,X",no
+8(E3),9,8,E3,E3,,"U,V,W,X",no
+9(E3),10,9,E3,E3,,"U,V,W,X",no
+10(E3),11,10,E3,E3,,"U,V,W,X",no
+11(E3),12,11,E3,E3,,"U,V,W,X",no
+12(E3),13,12,E3,E3,,"U,V,W,X",no
+13(E3),14,13,E3,E3,,"U,V,W,X",no
+14(E3),15,14,E3,E3,,"U,V,W,X",no
+15(E3),16,15,E3,E3,,"U,V,W,X",no
+16(E3),17,16,E3,E3,,"U,V,W,X",no
+17(E3),18,17,E3,E3,,"U,V,W,X",no
+18(E3),19,18,E3,E3,,"U,V,W,X",no
+19(E3),20,19,E3,E3,,"U,V,W,X",no
+20(E3),21,20,E3,E3,,"U,V,W,X",no
+21(E3),22,21,E3,E3,,"U,V,W,X",no
+22(E3),23,22,E3,E3,,"U,V,W,X",no
+23(E3),24,23,E3,E3,,"U,V,W,X",no
+24(E3),25,24,E3,E3,,"U,V,W,X",no
+25(E3),26,25,E3,E3,,"U,V,W,X",no
+26(E3),27,26,E3,E3,,"U,V,W,X",no
+27(E3),28,27,E3,E3,,"U,V,W,X",no
+28(E3),29,28,E3,E3,,"U,V,W,X",no
+29(E3),30,29,E3,E3,,"U,V,W,X",no
+30(E3),31,30,E3,E3,,"U,V,W,X",no
+31(E3),32,31,E3,E3,,"U,V,W,X",no
+32(E3),33,32,E3,E3,,"U,V,W,X",no
+33(E3),34,33,E3,E3,,"U,V,W,X",no
+34(E3),35,34,E3,E3,,"U,V,W,X",no
+35(E3),36,35,E3,E3,,"U,V,W,X",no
+36(E3),37,36,E3,E3,,"U,V,W,X",no
+37(E3),38,37,E3,E3,,"U,V,W,X",no
+38(E3),39,38,E3,E3,,"U,V,W,X",no
+39(E3),40,39,E3,E3,,"U,V,W,X",no
+40(E3),41,40,E3,E3,,"U,V,W,X",no
+41(E3),42,41,E3,E3,,"U,V,W,X",no
+42(E3),43,42,E3,E3,,"U,V,W,X",no
+43(E3),44,43,E3,E3,,"U,V,W,X",no
+44(E3),45,44,E3,E3,,"U,V,W,X",no
+45(E3),46,45,E3,E3,,"U,V,W,X",no
+46(E3),47,46,E3,E3,,"U,V,W,X",no
+47(E3),48,47,E3,E3,,"U,V,W,X",no
+48(E3),49,48,E3,E3,,"U,V,W,X",no
+49(E3),50,49,E3,E3,,"U,V,W,X",no
+50(E3),51,50,E3,E3,,"U,V,W,X",no
+51(E3),52,51,E3,E3,,"U,V,W,X",no
+52(E3),53,52,E3,E3,,"U,V,W,X",no
+53(E3),54,53,E3,E3,,"U,V,W,X",no
+54(E3),55,54,E3,E3,,"U,V,W,X",no
+55(E3),56,55,E3,E3,,"U,V,W,X",no
+56(E3),57,56,E3,E3,,"U,V,W,X",no
+57(E3),58,57,E3,E3,,"U,V,W,X",no
+58(E3),59,58,E3,E3,,"U,V,W,X",no
+59(E3),60,59,E3,E3,,"U,V,W,X",no
+60(E3),61,60,E3,E3,,"U,V,W,X",no
+61(E3),62,61,E3,E3,,"U,V,W,X",no
+62(E3),63,62,E3,E3,,"U,V,W,X",no
+63(E3),64,63,E3,E3,,"U,V,W,X",no
+64(E3),65,64,E3,E3,,"U,V,W,X",no
+1(E2),66,1,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+2(E2),67,2,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+3(E2),68,3,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+4(E2),69,4,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+5(E2),70,5,E2,E2-n-linker,"E,F,G,H","E,F,G,H",intraspike
+6(E2),71,6,E2,E2-n-linker,"E,F,G,H","E,F,G,H",intraspike
+7(E2),72,7,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+8(E2),73,8,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+9(E2),74,9,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+10(E2),75,10,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+11(E2),76,11,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+12(E2),77,12,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+13(E2),78,13,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+14(E2),79,14,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+15(E2),80,15,E2,E2-n-linker,"E,F,G,H","E,F,G,H",no
+16(E2),81,16,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+17(E2),82,17,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+18(E2),83,18,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+19(E2),84,19,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+20(E2),85,20,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+21(E2),86,21,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+22(E2),87,22,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+23(E2),88,23,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+24(E2),89,24,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+25(E2),90,25,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+26(E2),91,26,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+27(E2),92,27,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+28(E2),93,28,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+29(E2),94,29,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+30(E2),95,30,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+31(E2),96,31,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+32(E2),97,32,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+33(E2),98,33,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+34(E2),99,34,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+35(E2),100,35,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+36(E2),101,36,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+37(E2),102,37,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+38(E2),103,38,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+39(E2),104,39,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+40(E2),105,40,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+41(E2),106,41,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+42(E2),107,42,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+43(E2),108,43,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+44(E2),109,44,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+45(E2),110,45,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+46(E2),111,46,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+47(E2),112,47,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+48(E2),113,48,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+49(E2),114,49,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+50(E2),115,50,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+51(E2),116,51,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+52(E2),117,52,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+53(E2),118,53,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+54(E2),119,54,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+55(E2),120,55,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+56(E2),121,56,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+57(E2),122,57,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+58(E2),123,58,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+59(E2),124,59,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+60(E2),125,60,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+61(E2),126,61,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+62(E2),127,62,E2,E2-domain a,"E,F,G,H","E,F,G,H",intraspike
+63(E2),128,63,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+64(E2),129,64,E2,E2-domain a,"E,F,G,H","E,F,G,H",intraspike
+65(E2),130,65,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+66(E2),131,66,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+67(E2),132,67,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+68(E2),133,68,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+69(E2),134,69,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+70(E2),135,70,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+71(E2),136,71,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+72(E2),137,72,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+73(E2),138,73,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+74(E2),139,74,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+75(E2),140,75,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+76(E2),141,76,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+77(E2),142,77,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+78(E2),143,78,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+79(E2),144,79,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+80(E2),145,80,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+81(E2),146,81,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+82(E2),147,82,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+83(E2),148,83,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+84(E2),149,84,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+85(E2),150,85,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+86(E2),151,86,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+87(E2),152,87,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+88(E2),153,88,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+89(E2),154,89,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+90(E2),155,90,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+91(E2),156,91,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+92(E2),157,92,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+93(E2),158,93,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+94(E2),159,94,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+95(E2),160,95,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+96(E2),161,96,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+97(E2),162,97,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+98(E2),163,98,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+99(E2),164,99,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+100(E2),165,100,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+101(E2),166,101,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+102(E2),167,102,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+103(E2),168,103,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+104(E2),169,104,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+105(E2),170,105,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+106(E2),171,106,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+107(E2),172,107,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+108(E2),173,108,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+109(E2),174,109,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+110(E2),175,110,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+111(E2),176,111,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+112(E2),177,112,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+113(E2),178,113,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+114(E2),179,114,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+115(E2),180,115,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+116(E2),181,116,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+117(E2),182,117,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+118(E2),183,118,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+119(E2),184,119,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+120(E2),185,120,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+121(E2),186,121,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+122(E2),187,122,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+123(E2),188,123,E2,E2-domain a,"E,F,G,H","E,F,G,H",wrapped
+124(E2),189,124,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+125(E2),190,125,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+126(E2),191,126,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+127(E2),192,127,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+128(E2),193,128,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+129(E2),194,129,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+130(E2),195,130,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+131(E2),196,131,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+132(E2),197,132,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+133(E2),198,133,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+134(E2),199,134,E2,E2-domain a,"E,F,G,H","E,F,G,H",no
+135(E2),200,135,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+136(E2),201,136,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+137(E2),202,137,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+138(E2),203,138,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+139(E2),204,139,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+140(E2),205,140,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+141(E2),206,141,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+142(E2),207,142,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+143(E2),208,143,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+144(E2),209,144,E2,E2-arch1,"E,F,G,H","E,F,G,H",intraspike
+145(E2),210,145,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+146(E2),211,146,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+147(E2),212,147,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+148(E2),213,148,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+149(E2),214,149,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+150(E2),215,150,E2,E2-arch1,"E,F,G,H","E,F,G,H",intraspike
+151(E2),216,151,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+152(E2),217,152,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+153(E2),218,153,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+154(E2),219,154,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+155(E2),220,155,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+156(E2),221,156,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+157(E2),222,157,E2,E2-arch1,"E,F,G,H","E,F,G,H",intraspike
+158(E2),223,158,E2,E2-arch1,"E,F,G,H","E,F,G,H",intraspike
+159(E2),224,159,E2,E2-arch1,"E,F,G,H","E,F,G,H",intraspike
+160(E2),225,160,E2,E2-arch1,"E,F,G,H","E,F,G,H",intraspike
+161(E2),226,161,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+162(E2),227,162,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+163(E2),228,163,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+164(E2),229,164,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+165(E2),230,165,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+166(E2),231,166,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+167(E2),232,167,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+168(E2),233,168,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+169(E2),234,169,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+170(E2),235,170,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+171(E2),236,171,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+172(E2),237,172,E2,E2-arch1,"E,F,G,H","E,F,G,H",no
+173(E2),238,173,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+174(E2),239,174,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+175(E2),240,175,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+176(E2),241,176,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+177(E2),242,177,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+178(E2),243,178,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+179(E2),244,179,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+180(E2),245,180,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+181(E2),246,181,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+182(E2),247,182,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+183(E2),248,183,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+184(E2),249,184,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+185(E2),250,185,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+186(E2),251,186,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+187(E2),252,187,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+188(E2),253,188,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+189(E2),254,189,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+190(E2),255,190,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+191(E2),256,191,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+192(E2),257,192,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+193(E2),258,193,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+194(E2),259,194,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+195(E2),260,195,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+196(E2),261,196,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+197(E2),262,197,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+198(E2),263,198,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+199(E2),264,199,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+200(E2),265,200,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+201(E2),266,201,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+202(E2),267,202,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+203(E2),268,203,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+204(E2),269,204,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+205(E2),270,205,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+206(E2),271,206,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+207(E2),272,207,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+208(E2),273,208,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+209(E2),274,209,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+210(E2),275,210,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+211(E2),276,211,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+212(E2),277,212,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+213(E2),278,213,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+214(E2),279,214,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+215(E2),280,215,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+216(E2),281,216,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+217(E2),282,217,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+218(E2),283,218,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+219(E2),284,219,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+220(E2),285,220,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+221(E2),286,221,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+222(E2),287,222,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+223(E2),288,223,E2,E2-domain b,"E,F,G,H","E,F,G,H",wrapped
+224(E2),289,224,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+225(E2),290,225,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+226(E2),291,226,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+227(E2),292,227,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+228(E2),293,228,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+229(E2),294,229,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+230(E2),295,230,E2,E2-domain b,"E,F,G,H","E,F,G,H",no
+231(E2),296,231,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+232(E2),297,232,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+233(E2),298,233,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+234(E2),299,234,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+235(E2),300,235,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+236(E2),301,236,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+237(E2),302,237,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+238(E2),303,238,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+239(E2),304,239,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+240(E2),305,240,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+241(E2),306,241,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+242(E2),307,242,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+243(E2),308,243,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+244(E2),309,244,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+245(E2),310,245,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+246(E2),311,246,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+247(E2),312,247,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+248(E2),313,248,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+249(E2),314,249,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+250(E2),315,250,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+251(E2),316,251,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+252(E2),317,252,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+253(E2),318,253,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+254(E2),319,254,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+255(E2),320,255,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+256(E2),321,256,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+257(E2),322,257,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+258(E2),323,258,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+259(E2),324,259,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+260(E2),325,260,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+261(E2),326,261,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+262(E2),327,262,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+263(E2),328,263,E2,E2-arch2,"E,F,G,H","E,F,G,H",intraspike
+264(E2),329,264,E2,E2-arch2,"E,F,G,H","E,F,G,H",intraspike
+265(E2),330,265,E2,E2-arch2,"E,F,G,H","E,F,G,H",intraspike
+266(E2),331,266,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+267(E2),332,267,E2,E2-arch2,"E,F,G,H","E,F,G,H",intraspike
+268(E2),333,268,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+269(E2),334,269,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+270(E2),335,270,E2,E2-arch2,"E,F,G,H","E,F,G,H",no
+271(E2),336,271,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+272(E2),337,272,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+273(E2),338,273,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+274(E2),339,274,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+275(E2),340,275,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+276(E2),341,276,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+277(E2),342,277,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+278(E2),343,278,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+279(E2),344,279,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+280(E2),345,280,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+281(E2),346,281,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+282(E2),347,282,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+283(E2),348,283,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+284(E2),349,284,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+285(E2),350,285,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+286(E2),351,286,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+287(E2),352,287,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+288(E2),353,288,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+289(E2),354,289,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+290(E2),355,290,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+291(E2),356,291,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+292(E2),357,292,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+293(E2),358,293,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+294(E2),359,294,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+295(E2),360,295,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+296(E2),361,296,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+297(E2),362,297,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+298(E2),363,298,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+299(E2),364,299,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+300(E2),365,300,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+301(E2),366,301,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+302(E2),367,302,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+303(E2),368,303,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+304(E2),369,304,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+305(E2),370,305,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+306(E2),371,306,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+307(E2),372,307,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+308(E2),373,308,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+309(E2),374,309,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+310(E2),375,310,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+311(E2),376,311,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+312(E2),377,312,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+313(E2),378,313,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+314(E2),379,314,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+315(E2),380,315,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+316(E2),381,316,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+317(E2),382,317,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+318(E2),383,318,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+319(E2),384,319,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+320(E2),385,320,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+321(E2),386,321,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+322(E2),387,322,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+323(E2),388,323,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+324(E2),389,324,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+325(E2),390,325,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+326(E2),391,326,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+327(E2),392,327,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+328(E2),393,328,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+329(E2),394,329,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+330(E2),395,330,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+331(E2),396,331,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+332(E2),397,332,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+333(E2),398,333,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+334(E2),399,334,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+335(E2),400,335,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+336(E2),401,336,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+337(E2),402,337,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+338(E2),403,338,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+339(E2),404,339,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+340(E2),405,340,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+341(E2),406,341,E2,E2-domain c,"E,F,G,H","E,F,G,H",no
+342(E2),407,342,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+343(E2),408,343,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+344(E2),409,344,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+345(E2),410,345,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+346(E2),411,346,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+347(E2),412,347,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+348(E2),413,348,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+349(E2),414,349,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+350(E2),415,350,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+351(E2),416,351,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+352(E2),417,352,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+353(E2),418,353,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+354(E2),419,354,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+355(E2),420,355,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+356(E2),421,356,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+357(E2),422,357,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+358(E2),423,358,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+359(E2),424,359,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+360(E2),425,360,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+361(E2),426,361,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+362(E2),427,362,E2,E2-stem,"E,F,G,H","E,F,G,H",no
+363(E2),428,363,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+364(E2),429,364,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+365(E2),430,365,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+366(E2),431,366,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+367(E2),432,367,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+368(E2),433,368,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+369(E2),434,369,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+370(E2),435,370,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+371(E2),436,371,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+372(E2),437,372,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+373(E2),438,373,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+374(E2),439,374,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+375(E2),440,375,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+376(E2),441,376,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+377(E2),442,377,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+378(E2),443,378,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+379(E2),444,379,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+380(E2),445,380,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+381(E2),446,381,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+382(E2),447,382,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+383(E2),448,383,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+384(E2),449,384,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+385(E2),450,385,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+386(E2),451,386,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+387(E2),452,387,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+388(E2),453,388,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+389(E2),454,389,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+390(E2),455,390,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+391(E2),456,391,E2,E2-transmembrane,"E,F,G,H","E,F,G,H",no
+392(E2),457,392,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+393(E2),458,393,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+394(E2),459,394,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+395(E2),460,395,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+396(E2),461,396,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+397(E2),462,397,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+398(E2),463,398,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+399(E2),464,399,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+400(E2),465,400,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+401(E2),466,401,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+402(E2),467,402,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+403(E2),468,403,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+404(E2),469,404,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+405(E2),470,405,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+406(E2),471,406,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+407(E2),472,407,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+408(E2),473,408,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+409(E2),474,409,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+410(E2),475,410,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+411(E2),476,411,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+412(E2),477,412,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+413(E2),478,413,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+414(E2),479,414,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+415(E2),480,415,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+416(E2),481,416,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+417(E2),482,417,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+418(E2),483,418,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+419(E2),484,419,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+420(E2),485,420,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+421(E2),486,421,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+422(E2),487,422,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+423(E2),488,423,E2,E2-cytoplasmic,"E,F,G,H","E,F,G,H",no
+1(6K),489,1,6K,6K,,,no
+2(6K),490,2,6K,6K,,,no
+3(6K),491,3,6K,6K,,,no
+4(6K),492,4,6K,6K,,,no
+5(6K),493,5,6K,6K,,,no
+6(6K),494,6,6K,6K,,,no
+7(6K),495,7,6K,6K,,,no
+8(6K),496,8,6K,6K,,,no
+9(6K),497,9,6K,6K,,,no
+10(6K),498,10,6K,6K,,,no
+11(6K),499,11,6K,6K,,,no
+12(6K),500,12,6K,6K,,,no
+13(6K),501,13,6K,6K,,,no
+14(6K),502,14,6K,6K,,,no
+15(6K),503,15,6K,6K,,,no
+16(6K),504,16,6K,6K,,,no
+17(6K),505,17,6K,6K,,,no
+18(6K),506,18,6K,6K,,,no
+19(6K),507,19,6K,6K,,,no
+20(6K),508,20,6K,6K,,,no
+21(6K),509,21,6K,6K,,,no
+22(6K),510,22,6K,6K,,,no
+23(6K),511,23,6K,6K,,,no
+24(6K),512,24,6K,6K,,,no
+25(6K),513,25,6K,6K,,,no
+26(6K),514,26,6K,6K,,,no
+27(6K),515,27,6K,6K,,,no
+28(6K),516,28,6K,6K,,,no
+29(6K),517,29,6K,6K,,,no
+30(6K),518,30,6K,6K,,,no
+31(6K),519,31,6K,6K,,,no
+32(6K),520,32,6K,6K,,,no
+33(6K),521,33,6K,6K,,,no
+34(6K),522,34,6K,6K,,,no
+35(6K),523,35,6K,6K,,,no
+36(6K),524,36,6K,6K,,,no
+37(6K),525,37,6K,6K,,,no
+38(6K),526,38,6K,6K,,,no
+39(6K),527,39,6K,6K,,,no
+40(6K),528,40,6K,6K,,,no
+41(6K),529,41,6K,6K,,,no
+42(6K),530,42,6K,6K,,,no
+43(6K),531,43,6K,6K,,,no
+44(6K),532,44,6K,6K,,,no
+45(6K),533,45,6K,6K,,,no
+46(6K),534,46,6K,6K,,,no
+47(6K),535,47,6K,6K,,,no
+48(6K),536,48,6K,6K,,,no
+49(6K),537,49,6K,6K,,,no
+50(6K),538,50,6K,6K,,,no
+51(6K),539,51,6K,6K,,,no
+52(6K),540,52,6K,6K,,,no
+53(6K),541,53,6K,6K,,,no
+54(6K),542,54,6K,6K,,,no
+55(6K),543,55,6K,6K,,,no
+56(6K),544,56,6K,6K,,,no
+57(6K),545,57,6K,6K,,,no
+58(6K),546,58,6K,6K,,,no
+59(6K),547,59,6K,6K,,,no
+60(6K),548,60,6K,6K,,,no
+61(6K),549,61,6K,6K,,,no
+1(E1),550,1,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+2(E1),551,2,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+3(E1),552,3,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+4(E1),553,4,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+5(E1),554,5,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+6(E1),555,6,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+7(E1),556,7,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+8(E1),557,8,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+9(E1),558,9,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+10(E1),559,10,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+11(E1),560,11,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+12(E1),561,12,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+13(E1),562,13,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+14(E1),563,14,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+15(E1),564,15,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+16(E1),565,16,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+17(E1),566,17,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+18(E1),567,18,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+19(E1),568,19,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+20(E1),569,20,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+21(E1),570,21,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+22(E1),571,22,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+23(E1),572,23,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+24(E1),573,24,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+25(E1),574,25,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+26(E1),575,26,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+27(E1),576,27,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+28(E1),577,28,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+29(E1),578,29,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+30(E1),579,30,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+31(E1),580,31,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+32(E1),581,32,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+33(E1),582,33,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+34(E1),583,34,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+35(E1),584,35,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+36(E1),585,36,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+37(E1),586,37,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+38(E1),587,38,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+39(E1),588,39,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+40(E1),589,40,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+41(E1),590,41,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+42(E1),591,42,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+43(E1),592,43,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+44(E1),593,44,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+45(E1),594,45,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+46(E1),595,46,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+47(E1),596,47,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+48(E1),597,48,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+49(E1),598,49,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+50(E1),599,50,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+51(E1),600,51,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+52(E1),601,52,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+53(E1),602,53,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+54(E1),603,54,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+55(E1),604,55,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+56(E1),605,56,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+57(E1),606,57,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+58(E1),607,58,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+59(E1),608,59,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+60(E1),609,60,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+61(E1),610,61,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+62(E1),611,62,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+63(E1),612,63,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+64(E1),613,64,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+65(E1),614,65,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+66(E1),615,66,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+67(E1),616,67,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+68(E1),617,68,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+69(E1),618,69,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+70(E1),619,70,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+71(E1),620,71,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+72(E1),621,72,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+73(E1),622,73,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+74(E1),623,74,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+75(E1),624,75,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+76(E1),625,76,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+77(E1),626,77,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+78(E1),627,78,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+79(E1),628,79,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+80(E1),629,80,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+81(E1),630,81,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+82(E1),631,82,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+83(E1),632,83,E1,E1-domain II,"A,B,C,D","A,B,C,D",wrapped
+84(E1),633,84,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+85(E1),634,85,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",wrapped
+86(E1),635,86,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+87(E1),636,87,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",wrapped
+88(E1),637,88,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",wrapped
+89(E1),638,89,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",wrapped
+90(E1),639,90,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",wrapped
+91(E1),640,91,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",wrapped
+92(E1),641,92,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+93(E1),642,93,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+94(E1),643,94,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+95(E1),644,95,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+96(E1),645,96,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+97(E1),646,97,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+98(E1),647,98,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+99(E1),648,99,E1,E1-fusion loop,"A,B,C,D","A,B,C,D",no
+100(E1),649,100,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+101(E1),650,101,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+102(E1),651,102,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+103(E1),652,103,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+104(E1),653,104,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+105(E1),654,105,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+106(E1),655,106,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+107(E1),656,107,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+108(E1),657,108,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+109(E1),658,109,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+110(E1),659,110,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+111(E1),660,111,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+112(E1),661,112,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+113(E1),662,113,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+114(E1),663,114,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+115(E1),664,115,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+116(E1),665,116,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+117(E1),666,117,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+118(E1),667,118,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+119(E1),668,119,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+120(E1),669,120,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+121(E1),670,121,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+122(E1),671,122,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+123(E1),672,123,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+124(E1),673,124,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+125(E1),674,125,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+126(E1),675,126,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+127(E1),676,127,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+128(E1),677,128,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+129(E1),678,129,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+130(E1),679,130,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+131(E1),680,131,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+132(E1),681,132,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+133(E1),682,133,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+134(E1),683,134,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+135(E1),684,135,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+136(E1),685,136,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+137(E1),686,137,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+138(E1),687,138,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+139(E1),688,139,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+140(E1),689,140,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+141(E1),690,141,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+142(E1),691,142,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+143(E1),692,143,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+144(E1),693,144,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+145(E1),694,145,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+146(E1),695,146,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+147(E1),696,147,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+148(E1),697,148,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+149(E1),698,149,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+150(E1),699,150,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+151(E1),700,151,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+152(E1),701,152,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+153(E1),702,153,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+154(E1),703,154,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+155(E1),704,155,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+156(E1),705,156,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+157(E1),706,157,E1,E1-domain I,"A,B,C,D","A,B,C,D",intraspike
+158(E1),707,158,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+159(E1),708,159,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+160(E1),709,160,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+161(E1),710,161,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+162(E1),711,162,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+163(E1),712,163,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+164(E1),713,164,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+165(E1),714,165,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+166(E1),715,166,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+167(E1),716,167,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+168(E1),717,168,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+169(E1),718,169,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+170(E1),719,170,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+171(E1),720,171,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+172(E1),721,172,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+173(E1),722,173,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+174(E1),723,174,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+175(E1),724,175,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+176(E1),725,176,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+177(E1),726,177,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+178(E1),727,178,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+179(E1),728,179,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+180(E1),729,180,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+181(E1),730,181,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+182(E1),731,182,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+183(E1),732,183,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+184(E1),733,184,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+185(E1),734,185,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+186(E1),735,186,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+187(E1),736,187,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+188(E1),737,188,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+189(E1),738,189,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+190(E1),739,190,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+191(E1),740,191,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+192(E1),741,192,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+193(E1),742,193,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+194(E1),743,194,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+195(E1),744,195,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+196(E1),745,196,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+197(E1),746,197,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+198(E1),747,198,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+199(E1),748,199,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+200(E1),749,200,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+201(E1),750,201,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+202(E1),751,202,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+203(E1),752,203,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+204(E1),753,204,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+205(E1),754,205,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+206(E1),755,206,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+207(E1),756,207,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+208(E1),757,208,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+209(E1),758,209,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+210(E1),759,210,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+211(E1),760,211,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+212(E1),761,212,E1,E1-domain II,"A,B,C,D","A,B,C,D",interspike
+213(E1),762,213,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+214(E1),763,214,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+215(E1),764,215,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+216(E1),765,216,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+217(E1),766,217,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+218(E1),767,218,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+219(E1),768,219,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+220(E1),769,220,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+221(E1),770,221,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+222(E1),771,222,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+223(E1),772,223,E1,E1-domain II,"A,B,C,D","A,B,C,D",wrapped
+224(E1),773,224,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+225(E1),774,225,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+226(E1),775,226,E1,E1-domain II,"A,B,C,D","A,B,C,D",wrapped
+227(E1),776,227,E1,E1-domain II,"A,B,C,D","A,B,C,D",wrapped
+228(E1),777,228,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+229(E1),778,229,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+230(E1),779,230,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+231(E1),780,231,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+232(E1),781,232,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+233(E1),782,233,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+234(E1),783,234,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+235(E1),784,235,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+236(E1),785,236,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+237(E1),786,237,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+238(E1),787,238,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+239(E1),788,239,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+240(E1),789,240,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+241(E1),790,241,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+242(E1),791,242,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+243(E1),792,243,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+244(E1),793,244,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+245(E1),794,245,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+246(E1),795,246,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+247(E1),796,247,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+248(E1),797,248,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+249(E1),798,249,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+250(E1),799,250,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+251(E1),800,251,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+252(E1),801,252,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+253(E1),802,253,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+254(E1),803,254,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+255(E1),804,255,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+256(E1),805,256,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+257(E1),806,257,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+258(E1),807,258,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+259(E1),808,259,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+260(E1),809,260,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+261(E1),810,261,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+262(E1),811,262,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+263(E1),812,263,E1,E1-domain II,"A,B,C,D","A,B,C,D",intraspike
+264(E1),813,264,E1,E1-domain II,"A,B,C,D","A,B,C,D",intraspike
+265(E1),814,265,E1,E1-domain II,"A,B,C,D","A,B,C,D",intraspike
+266(E1),815,266,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+267(E1),816,267,E1,E1-domain II,"A,B,C,D","A,B,C,D",intraspike
+268(E1),817,268,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+269(E1),818,269,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+270(E1),819,270,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+271(E1),820,271,E1,E1-domain II,"A,B,C,D","A,B,C,D",no
+272(E1),821,272,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+273(E1),822,273,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+274(E1),823,274,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+275(E1),824,275,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+276(E1),825,276,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+277(E1),826,277,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+278(E1),827,278,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+279(E1),828,279,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+280(E1),829,280,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+281(E1),830,281,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+282(E1),831,282,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+283(E1),832,283,E1,E1-domain I,"A,B,C,D","A,B,C,D",no
+284(E1),833,284,E1,,"A,B,C,D","A,B,C,D",no
+285(E1),834,285,E1,,"A,B,C,D","A,B,C,D",no
+286(E1),835,286,E1,,"A,B,C,D","A,B,C,D",no
+287(E1),836,287,E1,,"A,B,C,D","A,B,C,D",no
+288(E1),837,288,E1,,"A,B,C,D","A,B,C,D",no
+289(E1),838,289,E1,,"A,B,C,D","A,B,C,D",no
+290(E1),839,290,E1,,"A,B,C,D","A,B,C,D",no
+291(E1),840,291,E1,,"A,B,C,D","A,B,C,D",no
+292(E1),841,292,E1,,"A,B,C,D","A,B,C,D",no
+293(E1),842,293,E1,,"A,B,C,D","A,B,C,D",no
+294(E1),843,294,E1,,"A,B,C,D","A,B,C,D",no
+295(E1),844,295,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+296(E1),845,296,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+297(E1),846,297,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+298(E1),847,298,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+299(E1),848,299,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+300(E1),849,300,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+301(E1),850,301,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+302(E1),851,302,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+303(E1),852,303,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+304(E1),853,304,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+305(E1),854,305,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+306(E1),855,306,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+307(E1),856,307,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+308(E1),857,308,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+309(E1),858,309,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+310(E1),859,310,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+311(E1),860,311,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+312(E1),861,312,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+313(E1),862,313,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+314(E1),863,314,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+315(E1),864,315,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+316(E1),865,316,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+317(E1),866,317,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+318(E1),867,318,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+319(E1),868,319,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+320(E1),869,320,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+321(E1),870,321,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+322(E1),871,322,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+323(E1),872,323,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+324(E1),873,324,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+325(E1),874,325,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+326(E1),875,326,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+327(E1),876,327,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+328(E1),877,328,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+329(E1),878,329,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+330(E1),879,330,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+331(E1),880,331,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+332(E1),881,332,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+333(E1),882,333,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+334(E1),883,334,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+335(E1),884,335,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+336(E1),885,336,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+337(E1),886,337,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+338(E1),887,338,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+339(E1),888,339,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+340(E1),889,340,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+341(E1),890,341,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+342(E1),891,342,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+343(E1),892,343,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+344(E1),893,344,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+345(E1),894,345,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+346(E1),895,346,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+347(E1),896,347,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+348(E1),897,348,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+349(E1),898,349,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+350(E1),899,350,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+351(E1),900,351,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+352(E1),901,352,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+353(E1),902,353,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+354(E1),903,354,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+355(E1),904,355,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+356(E1),905,356,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+357(E1),906,357,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+358(E1),907,358,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+359(E1),908,359,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+360(E1),909,360,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+361(E1),910,361,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+362(E1),911,362,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+363(E1),912,363,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+364(E1),913,364,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+365(E1),914,365,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+366(E1),915,366,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+367(E1),916,367,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+368(E1),917,368,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+369(E1),918,369,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+370(E1),919,370,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+371(E1),920,371,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+372(E1),921,372,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+373(E1),922,373,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+374(E1),923,374,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+375(E1),924,375,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+376(E1),925,376,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+377(E1),926,377,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+378(E1),927,378,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+379(E1),928,379,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+380(E1),929,380,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+381(E1),930,381,E1,E1-domain III,"A,B,C,D","A,B,C,D",no
+382(E1),931,382,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+383(E1),932,383,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+384(E1),933,384,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+385(E1),934,385,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+386(E1),935,386,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+387(E1),936,387,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+388(E1),937,388,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+389(E1),938,389,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+390(E1),939,390,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+391(E1),940,391,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+392(E1),941,392,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+393(E1),942,393,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+394(E1),943,394,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+395(E1),944,395,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+396(E1),945,396,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+397(E1),946,397,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+398(E1),947,398,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+399(E1),948,399,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+400(E1),949,400,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+401(E1),950,401,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+402(E1),951,402,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+403(E1),952,403,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+404(E1),953,404,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+405(E1),954,405,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+406(E1),955,406,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+407(E1),956,407,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+408(E1),957,408,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+409(E1),958,409,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+410(E1),959,410,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+411(E1),960,411,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+412(E1),961,412,E1,E1-stem,"A,B,C,D","A,B,C,D",no
+413(E1),962,413,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+414(E1),963,414,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+415(E1),964,415,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+416(E1),965,416,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+417(E1),966,417,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+418(E1),967,418,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+419(E1),968,419,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+420(E1),969,420,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+421(E1),970,421,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+422(E1),971,422,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+423(E1),972,423,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+424(E1),973,424,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+425(E1),974,425,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+426(E1),975,426,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+427(E1),976,427,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+428(E1),977,428,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+429(E1),978,429,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+430(E1),979,430,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+431(E1),980,431,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+432(E1),981,432,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+433(E1),982,433,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+434(E1),983,434,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+435(E1),984,435,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+436(E1),985,436,E1,E1-transmembrane,"A,B,C,D","A,B,C,D",no
+437(E1),986,437,E1,E1-cytoplasmic,"A,B,C,D","A,B,C,D",no
+438(E1),987,438,E1,E1-cytoplasmic,"A,B,C,D","A,B,C,D",no
+439(E1),988,439,E1,E1-cytoplasmic,"A,B,C,D","A,B,C,D",no

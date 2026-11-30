@@ -1,0 +1,70 @@
+# Configuration for creating summary plots across assays.
+
+# --------------------------------------------------------------------------------------
+# Define how to create an integrated set of line plots and heat maps that summarizes
+# antibody escape alongside other assays (eg, functional effects of mutations).
+# --------------------------------------------------------------------------------------
+
+# define defaults shared across summaries
+summary_default: &summary_default
+  min_times_seen: 2
+  min_frac_models: 0.75
+  alphabet: [R,K,H,D,E,Q,N,S,T,Y,W,F,A,I,L,M,V,G,P,C]  # amino acids to include
+  init_floor_escape_at_zero: false
+  init_site_escape_stat: sum
+  selectable_per_antibody_heatmap: True  # does heatmap allow per-antibody selection?
+  other_phenotypes:
+    entry in 293T Mxra8 cells:
+      csv: results/entry_binding_from_prior_study/293T-Mxra8_cell_entry.csv
+      stat: effect  # column to plot
+      positive_color: "#56B4E9"  # light blue, positive heatmap color
+      negative_color: "#E69F00"  # orange, negative heatmap color
+      max_at_least: 2
+      min_at_least: -6
+      init_min_value: -4
+      le_filters:
+        effect_std: 2.25  # remove if std less than this
+
+# list of all antibodies
+antibodies_default: &antibodies_default
+  stat: escape_mean  # statistic to use for escape
+  color_scheme: redblue
+  max_at_least: 2  # make heatmap max at least
+  min_at_least: -2  # make heatmap min at least this
+  le_filters:
+    escape_std: 2.75
+  antibody_list:  # antibodies to include: keys name used for `avg_escape`, values name for plot
+    CHK102: results/antibody_escape/averages/CHK102_mut_effect.csv 
+    CHK152: results/antibody_escape/averages/CHK152_mut_effect.csv 
+    CHK166: results/antibody_escape/averages/CHK166_mut_effect.csv
+    CHK265: results/antibody_escape/averages/CHK265_mut_effect.csv
+    4J21: results/antibody_escape/averages/4J21_mut_effect.csv
+    4N12: results/antibody_escape/averages/4N12_mut_effect.csv
+    RRV12: results/antibody_escape/averages/RRV12_mut_effect.csv
+    DC2M108: results/antibody_escape/averages/DC2M108_mut_effect.csv
+    DC2M357: results/antibody_escape/averages/DC2M357_mut_effect.csv
+
+# list of all sera
+sera_default: &sera_default
+  stat: escape_mean  # statistic to use for escape
+  color_scheme: redblue
+  max_at_least: 2  # make heatmap max at least
+  min_at_least: -2  # make heatmap min at least this
+  le_filters:
+    escape_std: 2.75
+  antibody_list:  # antibodies to include: keys name used for `avg_escape`, values name for plot
+    ARBSURV944: results/antibody_escape/averages/ARBSURV944_mut_effect.csv
+    ARBSURV1075: results/antibody_escape/averages/ARBSURV1075_mut_effect.csv
+
+# plot of all antibodies
+all_antibodies:
+  <<: *summary_default
+  antibody_escape:
+    antibodies: *antibodies_default
+
+# plot of all antibodies and sera
+all_antibodies_and_sera:
+  <<: *summary_default
+  antibody_escape:
+    antibodies: *antibodies_default
+    sera: *sera_default
