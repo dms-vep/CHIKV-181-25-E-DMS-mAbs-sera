@@ -25,7 +25,6 @@ summary_default: &summary_default
       le_filters:
         effect_std: 2.25  # remove if std less than this
 
-# list of all antibodies
 antibodies_default: &antibodies_default
   stat: escape_mean  # statistic to use for escape
   color_scheme: redblue
@@ -33,38 +32,75 @@ antibodies_default: &antibodies_default
   min_at_least: -2  # make heatmap min at least this
   le_filters:
     escape_std: 2.75
-  antibody_list:  # antibodies to include: keys name used for `avg_escape`, values name for plot
-    CHK102: results/antibody_escape/averages/CHK102_mut_effect.csv 
-    CHK152: results/antibody_escape/averages/CHK152_mut_effect.csv 
-    CHK166: results/antibody_escape/averages/CHK166_mut_effect.csv
-    CHK265: results/antibody_escape/averages/CHK265_mut_effect.csv
-    4J21: results/antibody_escape/averages/4J21_mut_effect.csv
-    4N12: results/antibody_escape/averages/4N12_mut_effect.csv
-    RRV12: results/antibody_escape/averages/RRV12_mut_effect.csv
-    DC2M108: results/antibody_escape/averages/DC2M108_mut_effect.csv
-    DC2M357: results/antibody_escape/averages/DC2M357_mut_effect.csv
-
-# list of all sera
-sera_default: &sera_default
-  stat: escape_mean  # statistic to use for escape
-  color_scheme: redblue
-  max_at_least: 2  # make heatmap max at least
-  min_at_least: -2  # make heatmap min at least this
-  le_filters:
-    escape_std: 2.75
-  antibody_list:  # antibodies to include: keys name used for `avg_escape`, values name for plot
-    ARBSURV944: results/antibody_escape/averages/ARBSURV944_mut_effect.csv
-    ARBSURV1075: results/antibody_escape/averages/ARBSURV1075_mut_effect.csv
 
 # plot of all antibodies
 all_antibodies:
   <<: *summary_default
+  antibody_escape: &all_antibodies_escape
+    antibodies:
+      <<: *antibodies_default
+      antibody_list:
+        CHK102: results/antibody_escape/averages/CHK102_mut_effect.csv 
+        CHK152: results/antibody_escape/averages/CHK152_mut_effect.csv 
+        CHK166: results/antibody_escape/averages/CHK166_mut_effect.csv
+        CHK265: results/antibody_escape/averages/CHK265_mut_effect.csv
+        4J21: results/antibody_escape/averages/4J21_mut_effect.csv
+        4N12: results/antibody_escape/averages/4N12_mut_effect.csv
+        RRV12: results/antibody_escape/averages/RRV12_mut_effect.csv
+        DC2M108: results/antibody_escape/averages/DC2M108_mut_effect.csv
+        DC2M357: results/antibody_escape/averages/DC2M357_mut_effect.csv
+
+mAbs:
+  <<: *summary_default
   antibody_escape:
-    antibodies: *antibodies_default
+    CHK265:
+      <<: *antibodies_default
+      antibody_list:
+        CHK265: results/antibody_escape/averages/CHK265_mut_effect.csv
+    CHK102:
+      <<: *antibodies_default
+      antibody_list:
+        CHK102: results/antibody_escape/averages/CHK102_mut_effect.csv 
+    CHK152:
+      <<: *antibodies_default
+      antibody_list:
+        CHK152: results/antibody_escape/averages/CHK152_mut_effect.csv 
+    CHK166:
+      <<: *antibodies_default
+      antibody_list:
+        CHK166: results/antibody_escape/averages/CHK166_mut_effect.csv
+    4J21:
+      <<: *antibodies_default
+      antibody_list:
+        4J21: results/antibody_escape/averages/4J21_mut_effect.csv
+    4N12:
+      <<: *antibodies_default
+      antibody_list:
+        4N12: results/antibody_escape/averages/4N12_mut_effect.csv
+    RRV12:
+      <<: *antibodies_default
+      antibody_list:
+        RRV12: results/antibody_escape/averages/RRV12_mut_effect.csv
+    DC2M108:
+      <<: *antibodies_default
+      antibody_list:
+        DC2M108: results/antibody_escape/averages/DC2M108_mut_effect.csv
+    DC2M357:
+      <<: *antibodies_default
+      antibody_list:
+        DC2M357: results/antibody_escape/averages/DC2M357_mut_effect.csv
+
+sera:
+  <<: *summary_default
+  antibody_escape: &sera_escape
+    sera:
+      <<: *antibodies_default
+      antibody_list:
+        ARBSURV944: results/antibody_escape/averages/ARBSURV944_mut_effect.csv
+        ARBSURV1075: results/antibody_escape/averages/ARBSURV1075_mut_effect.csv
 
 # plot of all antibodies and sera
 all_antibodies_and_sera:
   <<: *summary_default
   antibody_escape:
-    antibodies: *antibodies_default
-    sera: *sera_default
+    <<: [*all_antibodies_escape, *sera_escape]
