@@ -1,0 +1,310 @@
+<h1 id="antigenic-constraints-on-the-chikungunya-virus-envelope-proteins">Antigenic constraints on the Chikungunya virus envelope proteins</h1>
+<p>Analysis by Xiaohui Ju in the <a href="https://jbloomlab.org">Bloom lab</a> (2026)</p>
+<p>See <a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera">https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera</a> for full code.</p>
+<p>Documentation of results rendered as of Mon Nov 30 07:03:37 2026</p>
+<div class="toc"><span class="toctitle">Contents</span><ul>
+<li><a href="#barcode-to-codon-variant-lookup-table">Barcode to codon-variant lookup table</a></li>
+<li><a href="#count-barcodes-for-variants">Count barcodes for variants</a></li>
+<li><a href="#antibodyserum-escape">Antibody/serum escape</a></li>
+<li><a href="#integrated-summary-plots">Integrated summary plots</a></li>
+<li><a href="#entry-and-binding-measurements-from-prior-study">Entry and binding measurements from prior study</a></li>
+<li><a href="#antibodyserum-escape-logo-plots-of-top-sites">Antibody/serum escape logo plots of top sites</a></li>
+<li><a href="#neutralization-curves">Neutralization curves</a></li>
+<li><a href="#additional-data-csvs">additional data CSVs</a></li>
+</ul>
+</div>
+<h2 id="barcode-to-codon-variant-lookup-table">Barcode to codon-variant lookup table</h2>
+<h4 id="data-files">Data files</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/gene_sequence/codon.fasta">parental codon sequence</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/gene_sequence/protein.fasta">parental protein sequence</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/variants/codon_variants.csv">barcode to codon-variant lookup table</a></li>
+</ul>
+<h2 id="count-barcodes-for-variants">Count barcodes for variants</h2>
+<h4 id="analysis-notebooks">Analysis notebooks</h4>
+<ul>
+<li><a href="notebooks/analyze_variant_counts.html">Analysis of variant counts</a></li>
+</ul>
+<h4 id="data-files_1">Data files</h4>
+<ul>
+<li><details><summary>Barcode count CSVs (click triangle to expand/collapse)</summary><ul>
+
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-antibody-0-1_counts.csv">E_A-250211-293T_Mxra8-antibody-0-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK102-65IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK102-65IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK102-261IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK102-261IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK152-73IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK152-73IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK152-291IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK152-291IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK166-50IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK166-50IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK166-200IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK166-200IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK265-61IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK265-61IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-250211-293T_Mxra8-CHK265-245IC99-1_counts.csv">E_A-250211-293T_Mxra8-CHK265-245IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-251124-293T_Mxra8-ARBSURV944-0-1_counts.csv">E_B-251124-293T_Mxra8-ARBSURV944-0-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-251124-293T_Mxra8-ARBSURV944-IC99-1_counts.csv">E_B-251124-293T_Mxra8-ARBSURV944-IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-251124-293T_Mxra8-ARBSURV944-4IC99-1_counts.csv">E_B-251124-293T_Mxra8-ARBSURV944-4IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-251124-293T_Mxra8-ARBSURV944-12IC99-1_counts.csv">E_B-251124-293T_Mxra8-ARBSURV944-12IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-251124-293T_Mxra8-ARBSURV944-24IC99-1_counts.csv">E_B-251124-293T_Mxra8-ARBSURV944-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-251124-293T_Mxra8-ARBSURV944-48IC99-1_counts.csv">E_B-251124-293T_Mxra8-ARBSURV944-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-sera-0-1_counts.csv">E_A-251231-293T_Mxra8-sera-0-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-ARBSURV944-24IC99-1_counts.csv">E_A-251231-293T_Mxra8-ARBSURV944-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-ARBSURV944-48IC99-1_counts.csv">E_A-251231-293T_Mxra8-ARBSURV944-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-ARBSURV944-72IC99-1_counts.csv">E_A-251231-293T_Mxra8-ARBSURV944-72IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-ARBSURV1075-24IC99-1_counts.csv">E_A-251231-293T_Mxra8-ARBSURV1075-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-ARBSURV1075-48IC99-1_counts.csv">E_A-251231-293T_Mxra8-ARBSURV1075-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-251231-293T_Mxra8-ARBSURV1075-72IC99-1_counts.csv">E_A-251231-293T_Mxra8-ARBSURV1075-72IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-antibody-0-1_counts.csv">E_B-260312-293T_Mxra8-antibody-0-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK102-65IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK102-65IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK102-261IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK102-261IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK152-73IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK152-73IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK152-291IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK152-291IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK166-50IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK166-50IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK166-200IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK166-200IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK265-61IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK265-61IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-CHK265-245IC99-1_counts.csv">E_B-260312-293T_Mxra8-CHK265-245IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-ARBSURV1075-24IC99-1_counts.csv">E_B-260312-293T_Mxra8-ARBSURV1075-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-ARBSURV1075-48IC99-1_counts.csv">E_B-260312-293T_Mxra8-ARBSURV1075-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260312-293T_Mxra8-ARBSURV1075-72IC99-1_counts.csv">E_B-260312-293T_Mxra8-ARBSURV1075-72IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-antibody-0-1_counts.csv">E_B-260326-293T_Mxra8-antibody-0-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-4J21-78IC99-1_counts.csv">E_B-260326-293T_Mxra8-4J21-78IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-4J21-313IC99-1_counts.csv">E_B-260326-293T_Mxra8-4J21-313IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-4N12-87IC99-1_counts.csv">E_B-260326-293T_Mxra8-4N12-87IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-4N12-349IC99-1_counts.csv">E_B-260326-293T_Mxra8-4N12-349IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-RRV12-74IC99-1_counts.csv">E_B-260326-293T_Mxra8-RRV12-74IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-RRV12-295IC99-1_counts.csv">E_B-260326-293T_Mxra8-RRV12-295IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-RRV12-884IC99-1_counts.csv">E_B-260326-293T_Mxra8-RRV12-884IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-DC2M108-76IC99-1_counts.csv">E_B-260326-293T_Mxra8-DC2M108-76IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-DC2M108-303IC99-1_counts.csv">E_B-260326-293T_Mxra8-DC2M108-303IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-DC2M357-14IC99-1_counts.csv">E_B-260326-293T_Mxra8-DC2M357-14IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_B-260326-293T_Mxra8-DC2M357-57IC99-1_counts.csv">E_B-260326-293T_Mxra8-DC2M357-57IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-antibody-0-1_counts.csv">E_A-260401-293T_Mxra8-antibody-0-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-4J21-78IC99-1_counts.csv">E_A-260401-293T_Mxra8-4J21-78IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-4J21-313IC99-1_counts.csv">E_A-260401-293T_Mxra8-4J21-313IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-4N12-87IC99-1_counts.csv">E_A-260401-293T_Mxra8-4N12-87IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-4N12-349IC99-1_counts.csv">E_A-260401-293T_Mxra8-4N12-349IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-RRV12-74IC99-1_counts.csv">E_A-260401-293T_Mxra8-RRV12-74IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-RRV12-295IC99-1_counts.csv">E_A-260401-293T_Mxra8-RRV12-295IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-RRV12-884IC99-1_counts.csv">E_A-260401-293T_Mxra8-RRV12-884IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-DC2M108-76IC99-1_counts.csv">E_A-260401-293T_Mxra8-DC2M108-76IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-DC2M108-303IC99-1_counts.csv">E_A-260401-293T_Mxra8-DC2M108-303IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-DC2M357-14IC99-1_counts.csv">E_A-260401-293T_Mxra8-DC2M357-14IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/barcode_counts/E_A-260401-293T_Mxra8-DC2M357-57IC99-1_counts.csv">E_A-260401-293T_Mxra8-DC2M357-57IC99-1</a></li>
+</ul></details>
+
+</li>
+</ul>
+<h2 id="antibodyserum-escape">Antibody/serum escape</h2>
+<h4 id="final-summary-plots">Final summary plots</h4>
+<ul>
+<li><details><summary>antibody escape mutation effect plots (click triangle to expand/collapse)</summary><ul>
+
+<li><a href="htmls/CHK102_mut_effect.html">CHK102</a></li>
+<li><a href="htmls/CHK152_mut_effect.html">CHK152</a></li>
+<li><a href="htmls/CHK166_mut_effect.html">CHK166</a></li>
+<li><a href="htmls/CHK265_mut_effect.html">CHK265</a></li>
+<li><a href="htmls/ARBSURV944_mut_effect.html">ARBSURV944</a></li>
+<li><a href="htmls/ARBSURV1075_mut_effect.html">ARBSURV1075</a></li>
+<li><a href="htmls/4J21_mut_effect.html">4J21</a></li>
+<li><a href="htmls/4N12_mut_effect.html">4N12</a></li>
+<li><a href="htmls/RRV12_mut_effect.html">RRV12</a></li>
+<li><a href="htmls/DC2M108_mut_effect.html">DC2M108</a></li>
+<li><a href="htmls/DC2M357_mut_effect.html">DC2M357</a></li>
+</ul></details>
+
+</li>
+</ul>
+<h4 id="analysis-notebooks_1">Analysis notebooks</h4>
+<ul>
+<li><details><summary>Fits of polyclonal models to individual antibody escape selections (click triangle to expand/collapse)</summary><ul>
+
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-250211-CHK102.html">E_A-250211-CHK102</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260312-CHK102.html">E_B-260312-CHK102</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-250211-CHK152.html">E_A-250211-CHK152</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260312-CHK152.html">E_B-260312-CHK152</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-250211-CHK166.html">E_A-250211-CHK166</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260312-CHK166.html">E_B-260312-CHK166</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-250211-CHK265.html">E_A-250211-CHK265</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260312-CHK265.html">E_B-260312-CHK265</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-251124-ARBSURV944.html">E_B-251124-ARBSURV944</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-251231-ARBSURV944.html">E_A-251231-ARBSURV944</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-251231-ARBSURV1075.html">E_A-251231-ARBSURV1075</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260312-ARBSURV1075.html">E_B-260312-ARBSURV1075</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260326-4J21.html">E_B-260326-4J21</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-260401-4J21.html">E_A-260401-4J21</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260326-4N12.html">E_B-260326-4N12</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-260401-4N12.html">E_A-260401-4N12</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260326-RRV12.html">E_B-260326-RRV12</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-260401-RRV12.html">E_A-260401-RRV12</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260326-DC2M108.html">E_B-260326-DC2M108</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-260401-DC2M108.html">E_A-260401-DC2M108</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_B-260326-DC2M357.html">E_B-260326-DC2M357</a></li>
+<li><a href="notebooks/fit_escape_antibody_escape_E_A-260401-DC2M357.html">E_A-260401-DC2M357</a></li>
+</ul></details>
+
+</li>
+<li><details><summary>Average selections for antibody escape (click triangle to expand/collapse)</summary><ul>
+
+<li><a href="notebooks/avg_escape_antibody_escape_CHK102.html">CHK102</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_CHK152.html">CHK152</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_CHK166.html">CHK166</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_CHK265.html">CHK265</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_ARBSURV944.html">ARBSURV944</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_ARBSURV1075.html">ARBSURV1075</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_4J21.html">4J21</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_4N12.html">4N12</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_RRV12.html">RRV12</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_DC2M108.html">DC2M108</a></li>
+<li><a href="notebooks/avg_escape_antibody_escape_DC2M357.html">DC2M357</a></li>
+</ul></details>
+
+</li>
+</ul>
+<h4 id="data-files_2">Data files</h4>
+<ul>
+<li><details><summary>Probability (fraction) escape for each variant in each antibody escape selection (CSVs) (click triangle to expand/collapse)</summary><ul>
+
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK102/E_A-250211-293T_Mxra8-CHK102-65IC99-1_prob_escape.csv">E_A-250211-CHK102 E_A-250211-293T_Mxra8-CHK102-65IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK102/E_A-250211-293T_Mxra8-CHK102-261IC99-1_prob_escape.csv">E_A-250211-CHK102 E_A-250211-293T_Mxra8-CHK102-261IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK102/E_B-260312-293T_Mxra8-CHK102-65IC99-1_prob_escape.csv">E_B-260312-CHK102 E_B-260312-293T_Mxra8-CHK102-65IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK102/E_B-260312-293T_Mxra8-CHK102-261IC99-1_prob_escape.csv">E_B-260312-CHK102 E_B-260312-293T_Mxra8-CHK102-261IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK152/E_A-250211-293T_Mxra8-CHK152-73IC99-1_prob_escape.csv">E_A-250211-CHK152 E_A-250211-293T_Mxra8-CHK152-73IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK152/E_A-250211-293T_Mxra8-CHK152-291IC99-1_prob_escape.csv">E_A-250211-CHK152 E_A-250211-293T_Mxra8-CHK152-291IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK152/E_B-260312-293T_Mxra8-CHK152-73IC99-1_prob_escape.csv">E_B-260312-CHK152 E_B-260312-293T_Mxra8-CHK152-73IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK152/E_B-260312-293T_Mxra8-CHK152-291IC99-1_prob_escape.csv">E_B-260312-CHK152 E_B-260312-293T_Mxra8-CHK152-291IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK166/E_A-250211-293T_Mxra8-CHK166-50IC99-1_prob_escape.csv">E_A-250211-CHK166 E_A-250211-293T_Mxra8-CHK166-50IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK166/E_A-250211-293T_Mxra8-CHK166-200IC99-1_prob_escape.csv">E_A-250211-CHK166 E_A-250211-293T_Mxra8-CHK166-200IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK166/E_B-260312-293T_Mxra8-CHK166-50IC99-1_prob_escape.csv">E_B-260312-CHK166 E_B-260312-293T_Mxra8-CHK166-50IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK166/E_B-260312-293T_Mxra8-CHK166-200IC99-1_prob_escape.csv">E_B-260312-CHK166 E_B-260312-293T_Mxra8-CHK166-200IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK265/E_A-250211-293T_Mxra8-CHK265-61IC99-1_prob_escape.csv">E_A-250211-CHK265 E_A-250211-293T_Mxra8-CHK265-61IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-250211-CHK265/E_A-250211-293T_Mxra8-CHK265-245IC99-1_prob_escape.csv">E_A-250211-CHK265 E_A-250211-293T_Mxra8-CHK265-245IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK265/E_B-260312-293T_Mxra8-CHK265-61IC99-1_prob_escape.csv">E_B-260312-CHK265 E_B-260312-293T_Mxra8-CHK265-61IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-CHK265/E_B-260312-293T_Mxra8-CHK265-245IC99-1_prob_escape.csv">E_B-260312-CHK265 E_B-260312-293T_Mxra8-CHK265-245IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-251124-ARBSURV944/E_B-251124-293T_Mxra8-ARBSURV944-IC99-1_prob_escape.csv">E_B-251124-ARBSURV944 E_B-251124-293T_Mxra8-ARBSURV944-IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-251124-ARBSURV944/E_B-251124-293T_Mxra8-ARBSURV944-4IC99-1_prob_escape.csv">E_B-251124-ARBSURV944 E_B-251124-293T_Mxra8-ARBSURV944-4IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-251124-ARBSURV944/E_B-251124-293T_Mxra8-ARBSURV944-12IC99-1_prob_escape.csv">E_B-251124-ARBSURV944 E_B-251124-293T_Mxra8-ARBSURV944-12IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-251124-ARBSURV944/E_B-251124-293T_Mxra8-ARBSURV944-24IC99-1_prob_escape.csv">E_B-251124-ARBSURV944 E_B-251124-293T_Mxra8-ARBSURV944-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-251124-ARBSURV944/E_B-251124-293T_Mxra8-ARBSURV944-48IC99-1_prob_escape.csv">E_B-251124-ARBSURV944 E_B-251124-293T_Mxra8-ARBSURV944-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-251231-ARBSURV944/E_A-251231-293T_Mxra8-ARBSURV944-24IC99-1_prob_escape.csv">E_A-251231-ARBSURV944 E_A-251231-293T_Mxra8-ARBSURV944-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-251231-ARBSURV944/E_A-251231-293T_Mxra8-ARBSURV944-48IC99-1_prob_escape.csv">E_A-251231-ARBSURV944 E_A-251231-293T_Mxra8-ARBSURV944-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-251231-ARBSURV944/E_A-251231-293T_Mxra8-ARBSURV944-72IC99-1_prob_escape.csv">E_A-251231-ARBSURV944 E_A-251231-293T_Mxra8-ARBSURV944-72IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-251231-ARBSURV1075/E_A-251231-293T_Mxra8-ARBSURV1075-24IC99-1_prob_escape.csv">E_A-251231-ARBSURV1075 E_A-251231-293T_Mxra8-ARBSURV1075-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-251231-ARBSURV1075/E_A-251231-293T_Mxra8-ARBSURV1075-48IC99-1_prob_escape.csv">E_A-251231-ARBSURV1075 E_A-251231-293T_Mxra8-ARBSURV1075-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-251231-ARBSURV1075/E_A-251231-293T_Mxra8-ARBSURV1075-72IC99-1_prob_escape.csv">E_A-251231-ARBSURV1075 E_A-251231-293T_Mxra8-ARBSURV1075-72IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-ARBSURV1075/E_B-260312-293T_Mxra8-ARBSURV1075-24IC99-1_prob_escape.csv">E_B-260312-ARBSURV1075 E_B-260312-293T_Mxra8-ARBSURV1075-24IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-ARBSURV1075/E_B-260312-293T_Mxra8-ARBSURV1075-48IC99-1_prob_escape.csv">E_B-260312-ARBSURV1075 E_B-260312-293T_Mxra8-ARBSURV1075-48IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260312-ARBSURV1075/E_B-260312-293T_Mxra8-ARBSURV1075-72IC99-1_prob_escape.csv">E_B-260312-ARBSURV1075 E_B-260312-293T_Mxra8-ARBSURV1075-72IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-4J21/E_B-260326-293T_Mxra8-4J21-78IC99-1_prob_escape.csv">E_B-260326-4J21 E_B-260326-293T_Mxra8-4J21-78IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-4J21/E_B-260326-293T_Mxra8-4J21-313IC99-1_prob_escape.csv">E_B-260326-4J21 E_B-260326-293T_Mxra8-4J21-313IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-4J21/E_A-260401-293T_Mxra8-4J21-78IC99-1_prob_escape.csv">E_A-260401-4J21 E_A-260401-293T_Mxra8-4J21-78IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-4J21/E_A-260401-293T_Mxra8-4J21-313IC99-1_prob_escape.csv">E_A-260401-4J21 E_A-260401-293T_Mxra8-4J21-313IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-4N12/E_B-260326-293T_Mxra8-4N12-87IC99-1_prob_escape.csv">E_B-260326-4N12 E_B-260326-293T_Mxra8-4N12-87IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-4N12/E_B-260326-293T_Mxra8-4N12-349IC99-1_prob_escape.csv">E_B-260326-4N12 E_B-260326-293T_Mxra8-4N12-349IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-4N12/E_A-260401-293T_Mxra8-4N12-87IC99-1_prob_escape.csv">E_A-260401-4N12 E_A-260401-293T_Mxra8-4N12-87IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-4N12/E_A-260401-293T_Mxra8-4N12-349IC99-1_prob_escape.csv">E_A-260401-4N12 E_A-260401-293T_Mxra8-4N12-349IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-RRV12/E_B-260326-293T_Mxra8-RRV12-74IC99-1_prob_escape.csv">E_B-260326-RRV12 E_B-260326-293T_Mxra8-RRV12-74IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-RRV12/E_B-260326-293T_Mxra8-RRV12-295IC99-1_prob_escape.csv">E_B-260326-RRV12 E_B-260326-293T_Mxra8-RRV12-295IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-RRV12/E_B-260326-293T_Mxra8-RRV12-884IC99-1_prob_escape.csv">E_B-260326-RRV12 E_B-260326-293T_Mxra8-RRV12-884IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-RRV12/E_A-260401-293T_Mxra8-RRV12-74IC99-1_prob_escape.csv">E_A-260401-RRV12 E_A-260401-293T_Mxra8-RRV12-74IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-RRV12/E_A-260401-293T_Mxra8-RRV12-295IC99-1_prob_escape.csv">E_A-260401-RRV12 E_A-260401-293T_Mxra8-RRV12-295IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-RRV12/E_A-260401-293T_Mxra8-RRV12-884IC99-1_prob_escape.csv">E_A-260401-RRV12 E_A-260401-293T_Mxra8-RRV12-884IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-DC2M108/E_B-260326-293T_Mxra8-DC2M108-76IC99-1_prob_escape.csv">E_B-260326-DC2M108 E_B-260326-293T_Mxra8-DC2M108-76IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-DC2M108/E_B-260326-293T_Mxra8-DC2M108-303IC99-1_prob_escape.csv">E_B-260326-DC2M108 E_B-260326-293T_Mxra8-DC2M108-303IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-DC2M108/E_A-260401-293T_Mxra8-DC2M108-76IC99-1_prob_escape.csv">E_A-260401-DC2M108 E_A-260401-293T_Mxra8-DC2M108-76IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-DC2M108/E_A-260401-293T_Mxra8-DC2M108-303IC99-1_prob_escape.csv">E_A-260401-DC2M108 E_A-260401-293T_Mxra8-DC2M108-303IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-DC2M357/E_B-260326-293T_Mxra8-DC2M357-14IC99-1_prob_escape.csv">E_B-260326-DC2M357 E_B-260326-293T_Mxra8-DC2M357-14IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_B-260326-DC2M357/E_B-260326-293T_Mxra8-DC2M357-57IC99-1_prob_escape.csv">E_B-260326-DC2M357 E_B-260326-293T_Mxra8-DC2M357-57IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-DC2M357/E_A-260401-293T_Mxra8-DC2M357-14IC99-1_prob_escape.csv">E_A-260401-DC2M357 E_A-260401-293T_Mxra8-DC2M357-14IC99-1</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/by_selection/E_A-260401-DC2M357/E_A-260401-293T_Mxra8-DC2M357-57IC99-1_prob_escape.csv">E_A-260401-DC2M357 E_A-260401-293T_Mxra8-DC2M357-57IC99-1</a></li>
+</ul></details>
+
+</li>
+<li><details><summary>antibody escape CSVs (click triangle to expand/collapse)</summary><ul>
+
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/CHK102_mut_effect.csv">CHK102</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/CHK152_mut_effect.csv">CHK152</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/CHK166_mut_effect.csv">CHK166</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/CHK265_mut_effect.csv">CHK265</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/ARBSURV944_mut_effect.csv">ARBSURV944</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/ARBSURV1075_mut_effect.csv">ARBSURV1075</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/4J21_mut_effect.csv">4J21</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/4N12_mut_effect.csv">4N12</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/RRV12_mut_effect.csv">RRV12</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/DC2M108_mut_effect.csv">DC2M108</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/antibody_escape/averages/DC2M357_mut_effect.csv">DC2M357</a></li>
+</ul></details>
+
+</li>
+</ul>
+<h2 id="integrated-summary-plots">Integrated summary plots</h2>
+<h4 id="all-antibodies">all antibodies</h4>
+<ul>
+<li><a href="htmls/all_antibodies_overlaid.html">Summary plot (escape overlaid)</a></li>
+<li><a href="htmls/all_antibodies_faceted.html">Summary plot (escape faceted)</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/all_antibodies.csv">CSV summarizing results</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/all_antibodies_per_antibody_escape.csv">CSV summarizing per-antibody results</a></li>
+</ul>
+<h4 id="mabs">mAbs</h4>
+<ul>
+<li><a href="htmls/mAbs_overlaid.html">Summary plot (escape overlaid)</a></li>
+<li><a href="htmls/mAbs_faceted.html">Summary plot (escape faceted)</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/mAbs.csv">CSV summarizing results</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/mAbs_per_antibody_escape.csv">CSV summarizing per-antibody results</a></li>
+</ul>
+<h4 id="sera">sera</h4>
+<ul>
+<li><a href="htmls/sera_overlaid.html">Summary plot (escape overlaid)</a></li>
+<li><a href="htmls/sera_faceted.html">Summary plot (escape faceted)</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/sera.csv">CSV summarizing results</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/sera_per_antibody_escape.csv">CSV summarizing per-antibody results</a></li>
+</ul>
+<h4 id="all-antibodies-and-sera">all antibodies and sera</h4>
+<ul>
+<li><a href="htmls/all_antibodies_and_sera_overlaid.html">Summary plot (escape overlaid)</a></li>
+<li><a href="htmls/all_antibodies_and_sera_faceted.html">Summary plot (escape faceted)</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/all_antibodies_and_sera.csv">CSV summarizing results</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/summaries/all_antibodies_and_sera_per_antibody_escape.csv">CSV summarizing per-antibody results</a></li>
+</ul>
+<h2 id="entry-and-binding-measurements-from-prior-study">Entry and binding measurements from prior study</h2>
+<h4 id="csvs-of-prior-dms-measurements">CSVs of prior DMS measurements</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/entry_binding_from_prior_study/293T-Mxra8_cell_entry.csv">293T-Mxra8_cell_entry</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/entry_binding_from_prior_study/293T-TIM1_cell_entry.csv">293T-TIM1_cell_entry</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/entry_binding_from_prior_study/C636_cell_entry.csv">C636_cell_entry</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/entry_binding_from_prior_study/mouse_Mxra8_binding.csv">mouse_Mxra8_binding</a></li>
+</ul>
+<h2 id="antibodyserum-escape-logo-plots-of-top-sites">Antibody/serum escape logo plots of top sites</h2>
+<h4 id="logo-plot-svgs">Logo plot SVGs</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/CHK265.svg">CHK265</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/CHK166.svg">CHK166</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/CHK102.svg">CHK102</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/CHK152.svg">CHK152</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/4J21.svg">4J21</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/4N12.svg">4N12</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/RRV12.svg">RRV12</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/DC2M108.svg">DC2M108</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/DC2M357.svg">DC2M357</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/ARBSURV944.svg">ARBSURV944</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/ARBSURV1075.svg">ARBSURV1075</a></li>
+</ul>
+<h4 id="scale-bar-svgs">Scale bar SVGs</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/scale_bar_vertical.svg">vertical</a></li>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/escape_logos/scale_bar_horizontal.svg">horizontal</a></li>
+</ul>
+<h2 id="neutralization-curves">Neutralization curves</h2>
+<h4 id="figures">Figures</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/neutralization_curves/neutralization_curves.svg">Neutralization curves (SVG)</a></li>
+</ul>
+<h4 id="data-files_3">Data files</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/neutralization_curves/fit_params.csv">Neutralization curve fit parameters</a></li>
+</ul>
+<h4 id="analysis-notebooks_2">Analysis notebooks</h4>
+<ul>
+<li><a href="notebooks/neutralization_curves.html">Fitting and plotting the neutralization curves</a></li>
+</ul>
+<h2 id="additional-data-csvs">additional data CSVs</h2>
+<h4 id="csvs">CSVs</h4>
+<ul>
+<li><a href="https://github.com/dms-vep/CHIKV-181-25-E-DMS-mAbs-sera/blob/main/results/annotated_summary_csvs/phenotypes_per_antibody_escape_annotated.csv">annotated antibody mutation CSV</a></li>
+</ul>
