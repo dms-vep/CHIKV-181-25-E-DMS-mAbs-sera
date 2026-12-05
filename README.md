@@ -3,7 +3,7 @@ Study led by Xiaohui Ju in the [Bloom lab](https://jbloomlab.org/) that uses pse
 
 See [https://dms-vep.org/CHIKV-181-25-E-DMS-mAbs-sera](https://dms-vep.org/CHIKV-181-25-E-DMS-mAbs-sera) for the interactive HTML results of this pipeline.
 
-Note that this study uses the same library as a prior recent study by [Xu et al (2025)](https://doi.org/10.1101/2025.08.25.672233) that generates the pseudovirus library and measures how mutations affect cell entry and Mxra8 binding.
+Note that this study uses the same library as a prior recent study by [Ju et al (2025)](https://doi.org/10.1101/2025.08.25.672233) that generates the pseudovirus library and measures how mutations affect cell entry and Mxra8 binding.
 The cell entry and Mxra8 binding from that prior study are copied here, and then this repository performs new analyses of how mutations affect antibody and serum neutralization.
 
 ## Organization of this repo
@@ -29,24 +29,24 @@ The [conda](https://docs.conda.io/) environment used by the pipeline is that spe
 
 ### Custom analyses run as part of pipeline
 In addition to the core functionality of [dms-vep-pipeline-3](https://github.com/dms-vep/dms-vep-pipeline-3), some additional custom analyses are run by the pipeline.
-The rules for these analysis are in [custom_rules.smk](custom_rules.smk).
+The rules for these analyses are in [custom_rules.smk](custom_rules.smk).
 
 #### Getting cell entry and Mxra8 binding data from prior study
 The measurements of how mutations affect cell entry and Mxra8 binding from our prior study are copied to [results/entry_binding_from_prior_study](results/entry_binding_from_prior_study) to help annotate the new measurements of how mutations affect neutralization reported here.
 
 ### Data
-Input data utilized by the pipeline are located in [./data/](data). 
+Input data utilized by the pipeline are located in [./data/](data).
 
 ### Results and documentation
 The results of running the pipeline are placed in [./results/](results).
 Due to space, only some results are tracked. For those that are not, see the [.gitignore](.gitignore) document.
 
-The pipeline builds HTML documentation for the pipeline in ./results/docs and ./results/published_docs. 
+The pipeline builds HTML documentation for the pipeline in `./results/docs` and `./results/published_docs`.
 To visualize these docs via GitHub Pages, run:
 
     dms-vep-pipeline-3/publish_docs_gh-pages.sh
 
-This pushes the docs to the *gh-pages* branch, we can be viewed on GitHub Pages at [https://dms-vep.org/CHIKV-181-25-E-DMS-mAbs-sera](https://dms-vep.org/CHIKV-181-25-E-DMS-mAbs-sera).
+This pushes the docs to the *gh-pages* branch, which can be viewed on GitHub Pages at [https://dms-vep.org/CHIKV-181-25-E-DMS-mAbs-sera](https://dms-vep.org/CHIKV-181-25-E-DMS-mAbs-sera).
 
 ### Non-pipeline analyses
 All other non-pipeline analyses are contained in [./manual_analysis/](manual_analysis). The notebooks in this directory are not part of the main pipeline but have been used to generate files used as input for the pipeline.
