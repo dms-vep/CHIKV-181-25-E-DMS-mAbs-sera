@@ -25,7 +25,7 @@ logoplots:
       title: CHK-102
   CHK152:  # name of antibody as in results/summaries/all_antibodies_and_sera.csv
     top_n: 15  # show this many of the top sites in terms of total escape
-    add_sites: []  # add these sites
+    add_sites: ["11(E2)"]  # add these sites (E2 A11)
     dmslogo_draw_logo_kwargs:  # additional arguments to dmslogo.draw_logo
       widthscale: 1
       heightscale: 1
